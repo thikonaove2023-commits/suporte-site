@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Fale Conosco</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="min-h-screen bg-gradient-to-br from-black via-zinc-900 to-black flex items-center justify-center p-4 text-white">
+
+  <main class="w-full max-w-md">
+    <section class="bg-zinc-900/90 backdrop-blur rounded-3xl shadow-2xl p-6 border border-zinc-800">
+
+      <!-- Header -->
+      <header class="mb-6 text-center">
+        <h1 class="text-2xl font-bold tracking-tight">
+          Fale Conosco
+        </h1>
+        <p class="text-sm text-zinc-400 mt-1">
+          Nossa equipe está pronta para te ajudar
+        </p>
+      </header>
+
+      <!-- Formulário -->
+      <form
+        action="https://formspree.io/f/mnjzwonv"
+        method="POST"
+        class="space-y-4"
+      >
+
+        <!-- Nome -->
+        <div>
+          <label class="text-sm text-zinc-300">
+            Nome
+          </label>
+          <input
+            type="text"
+            name="nome"
+            required
+            class="mt-1 w-full rounded-xl bg-zinc-800 border border-zinc-700 px-4 py-3 text-sm placeholder-zinc-500 focus:outline-none focus:ring-2 focus:ring-green-500 focus:border-green-500 transition"
+            placeholder="Seu nome"
+          />
+        </div>
+
+        <!-- Email -->
+        <div>
+          <label class="text-sm text-zinc-300">
+            E-mail
+          </label>
+          <input
+            type="email"
+            name="email"
+            required
+            class="mt-1 w-full rounded-xl bg-zinc-800 border border-zinc-700 px-4 py-3 text-sm placeholder-zinc-500 focus:outline-none focus:ring-2 focus:ring-green-500 focus:border-green-500 transition"
+            placeholder="seuemail@email.com"
+          />
+        </div>
+
+        <!-- Tipo -->
+        <div>
+          <label class="text-sm text-zinc-300">
+            Tipo de problema
+          </label>
+          <select
+            name="tipo"
+            required
+            class="mt-1 w-full rounded-xl bg-zinc-800 border border-zinc-700 px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-green-500 focus:border-green-500 transition"
+          >
+            <option value="">Selecione uma opção</option>
+            <option>Problema técnico</option>
+            <option>Conta / Login</option>
+            <option>Pagamento</option>
+            <option>Outro</option>
+          </select>
+        </div>
+
+        <!-- Mensagem -->
+        <div>
+          <label class="text-sm text-zinc-300">
+            Mensagem
+          </label>
+          <textarea
+            name="message"
+            rows="4"
+            required
+            class="mt-1 w-full rounded-xl bg-zinc-800 border border-zinc-700 px-4 py-3 text-sm resize-none placeholder-zinc-500 focus:outline-none focus:ring-2 focus:ring-green-500 focus:border-green-500 transition"
+            placeholder="Descreva seu problema..."
+          ></textarea>
+        </div>
+
+        <!-- Assunto -->
+        <input type="hidden" name="_subject" value="Novo contato do suporte">
+
+        <!-- Botão -->
+        <button
+          type="submit"
+          class="w-full mt-4 bg-green-500 hover:bg-green-400 text-black font-semibold py-3 rounded-xl transition active:scale-95"
+        >
+          Enviar mensagem
+        </button>
+
+      </form>
+
+      <!-- Rodapé -->
+      <p class="text-xs text-zinc-500 text-center mt-5">
+        Atendimento rápido e seguro
+      </p>
+
+    </section>
+  </main>
+
+</body>
+</html>
